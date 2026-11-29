@@ -108,6 +108,29 @@ Most flashcard apps treat review as a chore. Synapse generates cards from your o
 
 ---
 
+### 🔍 UshuruLens — *2026*
+
+[GitHub](https://github.com/tyrtu/UshuruLens)
+
+<p align="center">
+  <img src="./demo/ushuru-lens/dashboard.png" height="320" style="max-height:320px;width:auto;object-fit:contain;" alt="UshuruLens dashboard showing totals, flag rate, flags by rule and sector mix"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="./demo/ushuru-lens/flags.png" height="320" style="max-height:320px;width:auto;object-fit:contain;" alt="UshuruLens flag list with severity, rule, status and business context"/>
+</p>
+
+A compliance tool that raises a flag without explaining itself is one analysts stop trusting. UshuruLens is an explainable analytics and case-review prototype built on synthetic revenue data — every flag stores the rule that fired, its version, the matched values and a human-readable reason, and every review action is appended to an audit trail rather than overwritten. The key engineering decision was making analysis idempotent: re-runs upsert flags by a stable dedupe key, so they never duplicate and in-progress review state survives.
+
+- Deterministic synthetic dataset generator with anomalies injected on purpose
+- Explainable rule engine (R01–R04) with a human-readable reason on every flag
+- Server-validated review workflow and an append-only audit log
+- Data-quality checks, admin CSV import, and filter-parity CSV exports with provenance metadata
+- FastAPI + PostgreSQL modular monolith with server-side RBAC (admin / analyst)
+- Three test layers — pytest, Vitest and Playwright — behind GitHub Actions CI
+
+`Python` `FastAPI` `SQLAlchemy` `Alembic` `PostgreSQL` `React` `TypeScript` `Vite` `Tailwind CSS` `Recharts`
+
+---
+
 ### 🍽️ TableKey — *2026*
 
 [GitHub](https://github.com/tyrtu/TableKey) · [Live App](https://table-key.vercel.app/)
