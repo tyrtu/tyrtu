@@ -94,7 +94,9 @@ I'm a 4th-year **BSc Software Engineering** student at **Kisii University** (Exp
 [GitHub](https://github.com/tyrtu/Synapse) · [Live App](https://web-synapse.vercel.app/)
 
 <p align="center">
-<img src="./demo/synapse/screens.png" width="90%" alt="Synapse app screens showing flashcard and study analytics UI"/>
+<img src="./demo/synapse/screens.png" width="30%" alt="Synapse Library on mobile"/>
+<img src="./demo/synapse/UI.png" width="30%" alt="Synapse Explore on mobile"/>
+<img src="./demo/synapse/UI (2).png" width="30%" alt="Synapse Settings on mobile"/>
 </p>
 
 Most flashcard apps treat review as a chore. Synapse generates cards from your own notes with AI and schedules them using spaced repetition, so the material sticks without manual curation.
